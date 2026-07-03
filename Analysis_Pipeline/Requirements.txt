@@ -1,0 +1,23 @@
+MATLAB version:
+- MATLAB R2023b version 23.2
+
+Operating system:
+- Tested on Windows 9 or higher
+
+Required MATLAB Toolboxes:
+- Statistics and Machine Learning Toolbox
+- Signal Processing Toolbox
+- Computer Vision Toolbox
+- Deep Learning Toolbox
+
+Required external packages/toolboxes
+
+- Neural Decoding Toolbox by Meyers, E. (2013) - https://readout.info/ 
+- ResNet-50 pretrained network
+- YOLOv4 pretrained detector ("csp-darknet53-coco")
+
+########
+If these models are not installed, MATLAB will prompt you to download the required support packages when the corresponding functions are executed.
+
+
+

@@ -1,0 +1,25 @@
+# MATLAB codes for cross-category contextual organization in human amygdala single-neuron recordings
+
+This repository contains the MATLAB scripts used to perform the analyses presented in the manuscript:
+
+"Cross-Category Visually Invariant Neurons in the Human Amygdala"
+
+
+## Data availability
+
+This repository contains only the MATLAB scripts used to perform the statistical analyses reported in the manuscript.
+
+## NOTE: The analysis scripts expect specific MATLAB matrix structures (.mat files) as input generated from the preprocessing of the raw experimental data. These intermediate files and the preprocessing pipeline are not included in this repository.
+
+Users wishing to run the analyses must generate the required input matrices from the publicly available raw dataset. The dataset contains the original variables as well as codes to extract  different kind of information (e.g., neuronal spike timestamps and event timestamps) needed to recreate the input files required by the analysis scripts.
+
+The original dataset is publicly available at:
+
+https://doi.org/10.17605/OSF.IO/VH5KQ
+
+
+To help users, more information about the required variables, formats, and input organization is provided within each script in this repository.
+
+## Citation
+
+If you use this code, please cite the associated publication.
